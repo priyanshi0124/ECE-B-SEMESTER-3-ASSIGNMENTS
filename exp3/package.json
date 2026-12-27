@@ -1,0 +1,13 @@
+@@ -0,0 +1,12 @@
+{
+  "name": "exp-3",
+  "version": "1.0.0",
+  "description": "Experiment 3: Creating a Basic HTTP Server Using Node.js",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC"
+}
