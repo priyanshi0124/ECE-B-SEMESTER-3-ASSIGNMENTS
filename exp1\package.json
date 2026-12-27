@@ -1,0 +1,12 @@
+{
+  "name": "exp-1",
+  "version": "1.0.0",
+  "description": "Experiment 1: Node.js Event-Driven Programming and Event Loop",
+  "main": "event-demo.js",
+  "scripts": {
+    "start": "node event-demo.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC"
+}
